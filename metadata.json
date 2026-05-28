@@ -1,0 +1,6 @@
+{
+  "name": "Smart City & Citizen Grievance Portal",
+  "description": "Unified civic redressal platform with interactive infrastructure tracking, utility outage broadcast heatmaps, stray animal NGO matching, contractor accountability, and server-side Gemini AI complaint routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
